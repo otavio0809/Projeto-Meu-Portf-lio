@@ -1,0 +1,109 @@
+/* Cores principais */
+:root {
+    --azul-petroleo: #0F4C5C;
+    --cinza-inox: #f2f2f2;
+    --branco: #ffffff;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--cinza-inox);
+    color: #222;
+}
+
+/* ===== MENU ===== */
+header {
+    background: var(--azul-petroleo);
+    padding: 15px 0;
+}
+
+nav {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h1 {
+    color: var(--branco);
+    margin: 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li a {
+    color: var(--branco);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+/* ===== HERO ===== */
+.hero {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    width: 90%;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.hero img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 100%;
+    border: 4px solid var(--azul-petroleo);
+}
+
+.objetivo {
+    font-size: 18px;
+    line-height: 1.4;
+    max-width: 500px;
+}
+
+/* ===== SEÇÕES ===== */
+
+section {
+    width: 90%;
+    margin: auto;
+    margin-bottom: 40px;
+}
+
+h2 {
+    color: var(--azul-petroleo);
+    margin-bottom: 10px;
+}
+
+/* ===== PROJETOS ===== */
+.projeto {
+    background: #ffffff;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    border-left: 5px solid var(--azul-petroleo);
+}
+
+.projeto a {
+    display: inline-block;
+    margin-top: 10px;
+    color: var(--azul-petroleo);
+    font-weight: bold;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: var(--azul-petroleo);
+    color: var(--branco);
+}
